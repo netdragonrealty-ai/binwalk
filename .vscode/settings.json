@@ -1,0 +1,8 @@
+{
+    "chat.agent.allowedNetworkDomains": [
+        "googleapis.com",
+        "replit.app",
+        "codex.app",
+        "local.app"
+    ]
+}

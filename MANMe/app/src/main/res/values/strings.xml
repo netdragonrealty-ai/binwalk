@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MANMe</string>
+    <string name="app_description">Multi-Device Security &amp; Data Protection</string>
+    
+    <!-- Features -->
+    <string name="surveillance_blocker">Surveillance Blocker</string>
+    <string name="data_guard">Data Exfiltration Guard</string>
+    <string name="multi_device_sync">Multi-Device Sync</string>
+    
+    <!-- Actions -->
+    <string name="view_logs">View Authentication Logs</string>
+    <string name="enable_protection">Enable Protection</string>
+    <string name="disable_protection">Disable Protection</string>
+    
+    <!-- Status -->
+    <string name="status_active">ACTIVE</string>
+    <string name="status_inactive">INACTIVE</string>
+    <string name="last_update">Last Update</string>
+    
+    <!-- Messages -->
+    <string name="service_starting">Starting security services...</string>
+    <string name="service_running">All security services running</string>
+    <string name="service_error">Error starting services</string>
+</resources>
